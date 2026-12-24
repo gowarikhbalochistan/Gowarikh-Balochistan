@@ -1,4 +1,5 @@
-import React from "react";
+ import React from "react";
+import Admin from "./Admin.jsx";
 
 const categories = [
   { name: "Photographs", detail: "Visual history and memories", icon: "▧" },
@@ -9,6 +10,12 @@ const categories = [
 ];
 
 export default function App() {
+  const path = window.location.pathname;
+
+  if (path === "/admin") {
+    return <Admin />;
+  }
+
   return (
     <main>
       <header className="navbar">
