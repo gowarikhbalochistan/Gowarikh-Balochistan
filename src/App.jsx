@@ -1,6 +1,6 @@
- import React from "react";
+import React from "react";
 import Admin from "./Admin.jsx";
-
+import Dashboard from "./Dashboard.jsx";
 const categories = [
   { name: "Photographs", detail: "Visual history and memories", icon: "▧" },
   { name: "Videos", detail: "Documentaries and recordings", icon: "▷" },
@@ -15,7 +15,9 @@ export default function App() {
   if (path === "/admin") {
     return <Admin />;
   }
-
+if (path === "/dashboard") {
+  return <Dashboard />;
+}
   return (
     <main>
       <header className="navbar">
