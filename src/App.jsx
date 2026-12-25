@@ -1,13 +1,7 @@
-import React from "react";
+ import React from "react";
 import Admin from "./Admin.jsx";
 import Dashboard from "./Dashboard.jsx";
-const categories = [
-  { name: "Photographs", detail: "Visual history and memories", icon: "▧" },
-  { name: "Videos", detail: "Documentaries and recordings", icon: "▷" },
-  { name: "Audio", detail: "Voices, music and oral history", icon: "♫" },
-  { name: "Documents", detail: "Books, records and archives", icon: "▤" },
-  { name: "Articles", detail: "Research, stories and knowledge", icon: "✎" },
-];
+import Archive from "./Archive.jsx";
 
 export default function App() {
   const path = window.location.pathname;
@@ -15,9 +9,10 @@ export default function App() {
   if (path === "/admin") {
     return <Admin />;
   }
-if (path === "/dashboard") {
-  return <Dashboard />;
-}
+  if (path === "/dashboard") {
+    return <Dashboard />;
+  }
+
   return (
     <main>
       <header className="navbar">
@@ -60,16 +55,7 @@ if (path === "/dashboard") {
           <p>Explore different collections of Balochistan's heritage.</p>
         </div>
 
-        <div className="category-grid">
-          {categories.map((category) => (
-            <a className="category-card" href="#archive" key={category.name}>
-              <span className="category-icon">{category.icon}</span>
-              <h3>{category.name}</h3>
-              <p>{category.detail}</p>
-              <span className="card-arrow">↗</span>
-            </a>
-          ))}
-        </div>
+        <Archive />
       </section>
 
       <section className="about-section" id="about">
