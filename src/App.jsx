@@ -26,7 +26,7 @@ export default function App() {
         <nav>
           <a href="#archive">Explore Archive</a>
           <a href="#about">About</a>
-          <a className="admin-link" href="/admin">Admin Login</a>
+         
         </nav>
       </header>
 
